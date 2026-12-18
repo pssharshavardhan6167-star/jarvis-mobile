@@ -1,0 +1,28 @@
+@ import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron'}
+body{background:#000;color:#0ff;padding:20 px}
+header{text-align:center}
+header h1{letter-spacing:6 px;text-shadow:0 0 12 px #0ff}
+header p{font-size:10 px;letter-spacing:4 px;opacity:.6}
+
+.core{position:relative;width:160 px;height:160 px;margin:25 px auto}
+.ring{position:absolute;border:2 px solid #0ff;border-radius:50 %;box-shadow:0 0 15 px #0ff}
+.r1{inset:0;border-top-color:transparent;animation:spin 3 s linear infinite}
+.r2{inset:20 px;border-bottom-color:transparent;animation:spin 2 s linear infinite reverse}
+.center{position:absolute;inset:50 px;background:#0ff;border-radius:50 %;box-shadow:0 0 30 px #0ff;animation:pulse 1.5 s infinite}
+@ keyframes spin{to{transform:rotate (360 deg)}}
+@ keyframes pulse{50 % {opacity:.4}}
+.core-text{text-align:center;font-size:11 px;letter-spacing:3 px}
+
+.status{border:1 px solid rgba (0,255,255,.3);background: rgba (0,255,255,.05);padding:12 px;margin:20 px 0}
+.status h2{font-size:12 px;letter-spacing:2 px;margin-bottom:8 px}
+.row{display:flex;justify-content:space-between;font-size:11 px;margin:6 px 0}
+.on{color:#0f0}.off{color:#f00}
+
+.chat{border:1 px solid rgba (0,255,255,.3);height:150 px;overflow-y:auto;padding:10 px;font-size:12 px}
+.msg{margin:6 px 0;padding:6 px;border-left:2 px solid #0ff;background: rgba (0,255,255,.08)}
+.msg.user{border-left-color:#fff}
+
+.input-area{display:flex;gap:8 px;margin-top:12 px}
+input{flex:1;background:#000;border:1 px solid #0ff;color:#0ff;padding:10 px}
+button{background:#0ff;color:#000;border:none;padding:10 px 16 px;font-weight:bold}
